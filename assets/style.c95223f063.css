@@ -31,6 +31,8 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 76px; -webkit-text-size-adjust: 100%; }
+/* Pixelify Sans draws the fi/fl ligatures like an "A"; !important so the font shorthand on any element can't reset it */
+*, *::before, *::after { font-variant-ligatures: none !important; }
 body {
   margin: 0;
   background: var(--bg) var(--stars);
