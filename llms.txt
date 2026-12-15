@@ -1,0 +1,107 @@
+# Spaghetti Inc. — 3D Print Tycoon
+
+> Spaghetti Inc. — 3D Print Tycoon is a cozy pixel-art business game about running a 3D printing farm. You start with one printer in a garage and grow a hall on several floors, with a crew, company clients, market fairs, your own web shop and brand. It is made by Tiny Ledger, a small independent studio.
+
+- Genre: tycoon / business simulation / idle, pixel art, single player
+- Platforms: web browser (PC, Android, iPhone, iPad), Windows, Linux (AppImage, .deb), Android (APK). Steam and Google Play versions are coming.
+- Price: free public beta. No ads in the browser and PC versions; on Android only optional rewarded ads.
+- Languages: English, Polish
+- Developer: Tiny Ledger (https://tiny-ledger.itch.io/)
+- Contact: support@spaghettiinc.cloud
+
+## Links
+
+- [Play in the browser (free)](https://spaghettiinc.cloud/play/)
+- [Website (English)](https://spaghettiinc.cloud/)
+- [Strona (polski)](https://spaghettiinc.cloud/pl/)
+- [How to play in the browser, iPhone and iPad](https://spaghettiinc.cloud/web/)
+- [Downloads for Windows, Linux and Android (itch.io)](https://tiny-ledger.itch.io/spaghetti-inc)
+- [Press kit: facts, screenshots, logos, trailer](https://spaghettiinc.cloud/presskit/)
+- [Discord community](https://discord.gg/aFEzVRhqXd)
+- [Privacy policy](https://spaghettiinc.cloud/privacy/)
+
+## What the player does
+
+- Prints and sells: picks jobs, watches filament, calibration and failed prints ("spaghetti").
+- Grows: buys printers, builds floors, hires a crew (operators, technician, buyer, sales rep, finisher, production manager).
+- Sells through a marketplace, company (B2B) orders with deadlines, market fairs with event cards, and later an own web shop and brand.
+- Reacts to stories: a product going viral and the knock-offs that follow, a filament crisis, power cuts, customer reviews.
+- Comes back daily: an order of the day sized to the farm, a streak bonus, a trend of the week and a weekly global ranking.
+- The farm keeps working while the game is closed (up to 8 hours, at half pace).
+
+## Progress of an active player (real saves of the developers' test bot)
+
+- 20 min of play: 4 printers, 1 floor, crew of 2, $1,672 earned. A few printers, the first marketplace sales and two helpers. The second floor is the next goal.
+- 1 hour of play: 8 printers, 2 floors, crew of 4, $11,397 earned. Companies order batches of parts with a deadline. The crew starts to carry the work.
+- 2 hours of play: 16 printers, 4 floors, crew of 8, $113,293 earned. Your own web shop and brand, and a finishing workshop that turns prints into premium products.
+- 5 hours of play: 24 printers, 6 floors, crew of 8, $1,376,455 earned. Six floors of printers, a full crew and over a million dollars earned.
+
+## FAQ
+
+### What is Spaghetti Inc.?
+
+Spaghetti Inc. — 3D Print Tycoon is a cozy pixel-art business game about running a 3D printing farm. You start with one printer in a garage and grow a hall on several floors, with a crew, company clients, market fairs, your own web shop and brand. It is made by Tiny Ledger, a small independent studio.
+
+### Is it free?
+
+Yes. The public beta is free in the browser and as apps for Windows, Linux and Android. The browser and PC versions have no ads. On Android, ads only play when you choose a reward such as Turbo.
+
+### Where can I play?
+
+In any modern browser at spaghettiinc.cloud/play/, on a PC, an Android phone, an iPhone or an iPad (add it to the Home Screen to keep your saves). Apps for Windows, Linux (AppImage and .deb) and Android (APK) are on itch.io. Steam and Google Play versions are coming.
+
+### Do I need to know 3D printing?
+
+No. The game explains filament, calibration and failed prints (the famous spaghetti) as you play. If you do print, you will recognise a lot of the jokes.
+
+### Does the farm work while I am away?
+
+Yes. Your printers and crew keep working for up to 8 hours while the game is closed, at half pace, and the game shows what you earned when you come back.
+
+### What is there to come back for every day?
+
+An order of the day sized to your farm, a streak bonus for delivering it day after day, a trend of the week that changes product prices, and a weekly global ranking.
+
+### Will my progress carry over?
+
+Saves carry over between beta versions. Progress will be reset once, at version 1.0.
+
+### Which languages does it support?
+
+English and Polish.
+
+## Po polsku
+
+Spaghetti Inc. — 3D Print Tycoon to spokojna gra ekonomiczna w pixel arcie o prowadzeniu farmy drukarek 3D. Zaczynasz od jednej drukarki w garażu, a kończysz z halą na kilka pięter, ekipą, klientami firmowymi, targami, własnym sklepem i marką. Robi ją Tiny Ledger, małe niezależne studio.
+
+### Czym jest Spaghetti Inc.?
+
+Spaghetti Inc. — 3D Print Tycoon to spokojna gra ekonomiczna w pixel arcie o prowadzeniu farmy drukarek 3D. Zaczynasz od jednej drukarki w garażu, a kończysz z halą na kilka pięter, ekipą, klientami firmowymi, targami, własnym sklepem i marką. Robi ją Tiny Ledger, małe niezależne studio.
+
+### Czy gra jest darmowa?
+
+Tak. Publiczna beta jest darmowa w przeglądarce i jako aplikacja na Windowsa, Linuksa i Androida. Wersje w przeglądarce i na PC nie mają reklam. Na Androidzie reklama włącza się tylko wtedy, gdy sam wybierzesz nagrodę, np. Turbo.
+
+### Gdzie mogę zagrać?
+
+W każdej nowej przeglądarce pod adresem spaghettiinc.cloud/play/, na komputerze, telefonie z Androidem, iPhonie i iPadzie (dodaj grę do ekranu początkowego, żeby zachować zapisy). Aplikacje na Windowsa, Linuksa (AppImage i .deb) i Androida (APK) są na itch.io. Wersje na Steam i Google Play są w drodze.
+
+### Czy muszę znać się na druku 3D?
+
+Nie. Gra sama tłumaczy filament, kalibrację i nieudane wydruki (słynne spaghetti). Jeśli drukujesz, rozpoznasz sporo żartów.
+
+### Czy farma pracuje, gdy mnie nie ma?
+
+Tak. Drukarki i ekipa pracują do 8 godzin po zamknięciu gry, w połowie tempa, a po powrocie gra pokazuje, ile zarobiłeś.
+
+### Po co wracać codziennie?
+
+Codziennie czeka zlecenie dnia dopasowane do Twojej farmy, seria z premią za dowożenie go dzień po dniu, trend tygodnia zmieniający ceny produktów i tygodniowy ranking globalny.
+
+### Czy postęp przejdzie do kolejnych wersji?
+
+Zapisy przechodzą między wersjami bety. Postęp zostanie wyzerowany raz, w wersji 1.0.
+
+### W jakich językach jest gra?
+
+Po polsku i po angielsku.

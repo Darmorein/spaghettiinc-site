@@ -1,13 +1,77 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://spaghettiinc.cloud/</loc></url>
-  <url><loc>https://spaghettiinc.cloud/privacy/</loc></url>
-  <url><loc>https://spaghettiinc.cloud/delete-account/</loc></url>
-  <url><loc>https://spaghettiinc.cloud/web/</loc></url>
-  <url><loc>https://spaghettiinc.cloud/presskit/</loc></url>
-  <url><loc>https://spaghettiinc.cloud/pl/</loc></url>
-  <url><loc>https://spaghettiinc.cloud/pl/privacy/</loc></url>
-  <url><loc>https://spaghettiinc.cloud/pl/delete-account/</loc></url>
-  <url><loc>https://spaghettiinc.cloud/pl/web/</loc></url>
-  <url><loc>https://spaghettiinc.cloud/pl/presskit/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://spaghettiinc.cloud/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spaghettiinc.cloud/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://spaghettiinc.cloud/pl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spaghettiinc.cloud/"/>
+  </url>
+  <url>
+    <loc>https://spaghettiinc.cloud/pl/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spaghettiinc.cloud/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://spaghettiinc.cloud/pl/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spaghettiinc.cloud/"/>
+  </url>
+  <url>
+    <loc>https://spaghettiinc.cloud/privacy/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spaghettiinc.cloud/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://spaghettiinc.cloud/pl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spaghettiinc.cloud/privacy/"/>
+  </url>
+  <url>
+    <loc>https://spaghettiinc.cloud/pl/privacy/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spaghettiinc.cloud/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://spaghettiinc.cloud/pl/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spaghettiinc.cloud/privacy/"/>
+  </url>
+  <url>
+    <loc>https://spaghettiinc.cloud/delete-account/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spaghettiinc.cloud/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://spaghettiinc.cloud/pl/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spaghettiinc.cloud/delete-account/"/>
+  </url>
+  <url>
+    <loc>https://spaghettiinc.cloud/pl/delete-account/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spaghettiinc.cloud/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://spaghettiinc.cloud/pl/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spaghettiinc.cloud/delete-account/"/>
+  </url>
+  <url>
+    <loc>https://spaghettiinc.cloud/web/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spaghettiinc.cloud/web/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://spaghettiinc.cloud/pl/web/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spaghettiinc.cloud/web/"/>
+  </url>
+  <url>
+    <loc>https://spaghettiinc.cloud/pl/web/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spaghettiinc.cloud/web/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://spaghettiinc.cloud/pl/web/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spaghettiinc.cloud/web/"/>
+  </url>
+  <url>
+    <loc>https://spaghettiinc.cloud/presskit/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spaghettiinc.cloud/presskit/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://spaghettiinc.cloud/pl/presskit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spaghettiinc.cloud/presskit/"/>
+  </url>
+  <url>
+    <loc>https://spaghettiinc.cloud/pl/presskit/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spaghettiinc.cloud/presskit/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://spaghettiinc.cloud/pl/presskit/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spaghettiinc.cloud/presskit/"/>
+  </url>
+  <url>
+    <loc>https://spaghettiinc.cloud/play/</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
 </urlset>

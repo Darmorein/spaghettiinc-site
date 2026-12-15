@@ -482,7 +482,52 @@ mark.todo { background: rgba(255, 93, 115, .16); color: #ff9aa8; padding: 0 4px;
 .nf-van { margin: 0 auto 24px; }
 
 /* ---------- responsive ---------- */
+
+/* ---------- journey: four real saves, garage to six floors ---------- */
+.journey h2 { margin-bottom: 14px; }
+.journey .lead { margin: 0 auto 48px; max-width: 62ch; color: var(--muted); }
+.jtrack { list-style: none; padding: 34px 0 0; margin: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; position: relative; }
+.jtrack::before {
+  /* the conveyor: a gold rail the four stops sit on */
+  content: ''; position: absolute; left: 12.5%; right: 12.5%; top: 12px; height: var(--px);
+  background: repeating-linear-gradient(90deg, var(--gold) 0 16px, var(--gold-dk) 16px 24px);
+}
+.jstep { position: relative; display: flex; flex-direction: column; }
+.jstep::before {
+  content: ''; position: absolute; left: 50%; top: -30px; width: 16px; height: 16px; margin-left: -8px;
+  background: var(--gold); box-shadow: 0 0 0 var(--px) var(--ink), 0 4px 0 var(--px) var(--gold-dk);
+}
+.jtime { margin: 0 0 12px; text-align: center; color: var(--muted); font-size: 16px; }
+.jtime b { color: var(--ink); background: var(--gold); padding: 3px 10px 5px; margin-right: 4px; box-shadow: 0 4px 0 var(--gold-dk); font-size: 18px; }
+.jshot {
+  margin: 0 auto 18px; background: var(--ink); padding: 8px; width: 100%; max-width: 260px;
+  box-shadow: 0 0 0 var(--px) var(--edge), 0 0 0 calc(var(--px) * 2) var(--ink), 8px 10px 0 calc(var(--px) * 2) rgba(0, 0, 0, .35);
+}
+.jshot img { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; image-rendering: pixelated; }
+.jstep h3 { color: var(--gold); text-align: center; font-size: 24px; margin: 0 0 10px; text-shadow: 0 3px 0 var(--ink); }
+.jfacts { list-style: none; padding: 0; margin: 0 0 12px; display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.jfacts li { background: var(--panel); box-shadow: inset 0 0 0 2px var(--edge); padding: 6px 8px 8px; display: flex; flex-direction: column; text-align: center; line-height: 1.2; }
+.jfacts b { color: var(--gold-lt); font-size: 20px; }
+.jfacts span { color: var(--muted); font-size: 13px; }
+.jstep > p:last-child { margin: 0; font-size: 16px; color: var(--text); text-align: center; }
+.journey .hint { margin-top: 36px; }
+
+/* ---------- FAQ ---------- */
+.faq h2 { margin-bottom: 32px; }
+.qa { padding: 0; margin-bottom: 12px; }
+.qa summary { cursor: pointer; list-style: none; padding: 18px 56px 20px 24px; position: relative; }
+.qa summary::-webkit-details-marker { display: none; }
+.qa summary::after { content: '+'; position: absolute; right: 24px; top: 14px; color: var(--gold); font-size: 28px; font-weight: 700; }
+.qa[open] summary::after { content: '−'; }
+.qa summary h3 { display: inline; margin: 0; font-size: 20px; color: var(--text); }
+.qa summary:hover h3 { color: var(--gold-lt); }
+.qa p { margin: 0; padding: 0 24px 22px; color: var(--muted); }
+
 @media (max-width: 1000px) {
+  /* journey: swipe through the four stops */
+  .jtrack { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 18px; padding: 34px 20px 12px; margin: 0 -20px; scrollbar-width: thin; }
+  .jtrack::before { left: 20px; right: auto; width: calc(4 * 250px + 3 * 18px - 250px); margin-left: 125px; }
+  .jstep { flex: 0 0 250px; scroll-snap-align: center; }
   .row, .row.flip { grid-template-columns: 1fr; gap: 28px; margin-bottom: 72px; }
   .row.flip .screen { order: 0; }
   .row-txt { text-align: center; }
