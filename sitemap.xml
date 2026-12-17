@@ -85,6 +85,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://spaghettiinc.cloud/presskit/"/>
   </url>
   <url>
+    <loc>https://spaghettiinc.cloud/changelog/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spaghettiinc.cloud/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://spaghettiinc.cloud/pl/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spaghettiinc.cloud/changelog/"/>
+  </url>
+  <url>
+    <loc>https://spaghettiinc.cloud/pl/changelog/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spaghettiinc.cloud/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://spaghettiinc.cloud/pl/changelog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://spaghettiinc.cloud/changelog/"/>
+  </url>
+  <url>
     <loc>https://spaghettiinc.cloud/play/</loc>
     <lastmod>2026-12-17</lastmod>
   </url>

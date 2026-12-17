@@ -575,3 +575,13 @@ mark.todo { background: rgba(255, 93, 115, .16); color: #ff9aa8; padding: 0 4px;
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .drive { left: 50%; transform: translateX(-50%); }
 }
+
+/* update log */
+.changelog .lead { color: var(--muted); margin-bottom: 2em; }
+.log-entry { padding: 22px 0; border-top: 2px solid rgba(255, 255, 255, .08); }
+.log-entry h2 { margin: 0; font-size: clamp(22px, 3vw, 28px); }
+.log-entry h2 a { color: var(--gold); text-decoration: none; }
+.log-entry h2 small { font-size: .5em; color: var(--teal); letter-spacing: .1em; text-transform: uppercase; vertical-align: middle; margin-left: 6px; }
+.log-date { margin: 4px 0 10px; color: var(--muted); font-size: .9em; }
+.log-entry ul { margin: 0; padding-left: 1.2em; }
+.log-entry li { margin: .3em 0; }

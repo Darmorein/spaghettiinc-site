@@ -17,6 +17,7 @@
 - [How to play in the browser, iPhone and iPad](https://spaghettiinc.cloud/web/)
 - [Downloads for Windows, Linux and Android (itch.io)](https://tiny-ledger.itch.io/spaghetti-inc)
 - [Press kit: facts, screenshots, logos, trailer](https://spaghettiinc.cloud/presskit/)
+- [Update log: every version since the first](https://spaghettiinc.cloud/changelog/)
 - [Discord community](https://discord.gg/aFEzVRhqXd)
 - [Privacy policy](https://spaghettiinc.cloud/privacy/)
 - [Terms of service](https://spaghettiinc.cloud/terms/)
