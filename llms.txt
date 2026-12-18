@@ -3,7 +3,7 @@
 > Spaghetti Inc. — 3D Print Tycoon is a cozy pixel-art business game about running a 3D printing farm. You start with one printer in a garage and grow a hall on several floors, with a crew, company clients, market fairs, your own web shop and brand. It is made by Tiny Ledger, a small independent studio.
 
 - Genre: tycoon / business simulation / idle, pixel art, single player
-- Platforms: web browser (PC, Android, iPhone, iPad), Windows, Linux (AppImage, .deb), Android (Google Play). A Steam version is coming.
+- Platforms: web browser (PC, Android, iPhone, iPad), Windows, Linux (AppImage, .deb), Android (Google Play). An iPhone and iPad app (App Store) and a Steam version are coming.
 - Price: free public beta. No ads in the browser and PC versions; on Android only optional rewarded ads.
 - Languages: English, Polish
 - Developer: Tiny Ledger (https://tiny-ledger.itch.io/)
@@ -152,7 +152,7 @@ Yes. The public beta is free in the browser and as apps for Windows, Linux and A
 
 ### Where can I play?
 
-In any modern browser at spaghettiinc.cloud/play/, on a PC, an Android phone, an iPhone or an iPad (add it to the Home Screen to keep your saves). The Android app is on Google Play; apps for Windows and Linux (AppImage and .deb) are on itch.io. A Steam version is coming.
+In any modern browser at spaghettiinc.cloud/play/, on a PC, an Android phone, an iPhone or an iPad (add it to the Home Screen to keep your saves). The Android app is on Google Play; apps for Windows and Linux (AppImage and .deb) are on itch.io. An iPhone and iPad app and a Steam version are coming.
 
 ### Do I need to know 3D printing?
 
@@ -188,7 +188,7 @@ Tak. Publiczna beta jest darmowa w przeglądarce i jako aplikacja na Windowsa, L
 
 ### Gdzie mogę zagrać?
 
-W każdej nowej przeglądarce pod adresem spaghettiinc.cloud/play/, na komputerze, telefonie z Androidem, iPhonie i iPadzie (dodaj grę do ekranu początkowego, żeby zachować zapisy). Aplikacja na Androida jest w Google Play, a na Windowsa i Linuksa (AppImage i .deb) na itch.io. Wersja na Steam jest w drodze.
+W każdej nowej przeglądarce pod adresem spaghettiinc.cloud/play/, na komputerze, telefonie z Androidem, iPhonie i iPadzie (dodaj grę do ekranu początkowego, żeby zachować zapisy). Aplikacja na Androida jest w Google Play, a na Windowsa i Linuksa (AppImage i .deb) na itch.io. Aplikacja na iPhone’a i iPada oraz wersja na Steam są w drodze.
 
 ### Czy muszę znać się na druku 3D?
 
