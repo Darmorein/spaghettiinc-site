@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Poradnik na start: jak rozwinąć farmę druku 3D · Spaghetti Inc.</title>
+<meta name="description" content="Jak zacząć w Spaghetti Inc.: pierwsze 20 minut, które produkty i filamenty się opłacają, kogo zatrudnić, czemu wydruki się psują i kiedy jechać na targi. Z tabelami prosto z gry.">
+<meta name="theme-color" content="#1a1527">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://spaghettiinc.cloud/pl/guide/">
+<link rel="alternate" hreflang="pl" href="https://spaghettiinc.cloud/pl/guide/">
+<link rel="alternate" hreflang="en" href="https://spaghettiinc.cloud/guide/">
+<link rel="alternate" hreflang="x-default" href="https://spaghettiinc.cloud/guide/">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/img/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="preload" href="/fonts/pixelify-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/pixelify-sans-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/style.4cf2f763cc.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Spaghetti Inc. — 3D Print Tycoon">
+<meta property="og:title" content="Poradnik na start: jak rozwinąć farmę druku 3D · Spaghetti Inc.">
+<meta property="og:description" content="Jak zacząć w Spaghetti Inc.: pierwsze 20 minut, które produkty i filamenty się opłacają, kogo zatrudnić, czemu wydruki się psują i kiedy jechać na targi. Z tabelami prosto z gry.">
+<meta property="og:url" content="https://spaghettiinc.cloud/pl/guide/">
+<meta property="og:image" content="https://spaghettiinc.cloud/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="pl_PL">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image:alt" content="Spaghetti Inc. — 3D Print Tycoon">
+<link rel="alternate" type="text/markdown" href="/llms.txt" title="Spaghetti Inc. for AI assistants">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://spaghettiinc.cloud/pl/guide/#article","headline":"Poradnik na start: jak rozwinąć farmę druku 3D","description":"Jak zacząć w Spaghetti Inc.: pierwsze 20 minut, które produkty i filamenty się opłacają, kogo zatrudnić, czemu wydruki się psują i kiedy jechać na targi. Z tabelami prosto z gry.","url":"https://spaghettiinc.cloud/pl/guide/","inLanguage":"pl","image":"https://spaghettiinc.cloud/img/og.jpg","about":{"@type":"VideoGame","@id":"https://spaghettiinc.cloud/#game","name":"Spaghetti Inc. — 3D Print Tycoon","url":"https://spaghettiinc.cloud/"},"author":{"@type":"Organization","@id":"https://spaghettiinc.cloud/#studio","name":"Tiny Ledger","url":"https://tiny-ledger.itch.io/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Spaghetti Inc.","item":"https://spaghettiinc.cloud/pl/"},{"@type":"ListItem","position":2,"name":"Poradnik na start: jak rozwinąć farmę druku 3D","item":"https://spaghettiinc.cloud/pl/guide/"}]}]}</script>
+<script src="/assets/main.1f20329c29.js" defer></script>
+</head>
+<body class="docpage">
+<a class="skip" href="#main">Przejdź do treści</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="/pl/"><img src="/img/icon-64.png" width="32" height="32" alt=""><span>Spaghetti&nbsp;Inc.</span></a>
+    <nav class="nav" aria-label="Menu"><a href="/pl/web/">Graj</a><a href="/pl/#journey">Podróż</a><a href="/pl/#features">O grze</a><a href="/pl/#screens">Zrzuty</a><a href="/pl/#faq">FAQ</a><a href="/pl/guide/">Poradnik</a><a href="/pl/changelog/">Aktualizacje</a><a href="/pl/presskit/">Dla prasy</a></nav>
+    <a class="lang" href="/guide/" hreflang="en" lang="en" title="English">EN</a>
+    <details class="mnav">
+      <summary aria-label="Menu"><span></span><span></span><span></span></summary>
+      <nav aria-label="Menu"><a href="/pl/web/">Graj</a><a href="/pl/#journey">Podróż</a><a href="/pl/#features">O grze</a><a href="/pl/#screens">Zrzuty</a><a href="/pl/#faq">FAQ</a><a href="/pl/guide/">Poradnik</a><a href="/pl/changelog/">Aktualizacje</a><a href="/pl/presskit/">Dla prasy</a></nav>
+    </details>
+  </div>
+</header>
+<main id="main">
+<article class="doc wrap narrow guide">
+  <h1>Poradnik na start: jak rozwinąć farmę druku 3D</h1>
+  <p class="lead">W skrócie: na początku bierz małe zlecenia od firm, jedź na jarmark, gdy zapełni się półka, kup drugą drukarkę, a potem zatrudnij operatora i zaopatrzeniowca, żeby farma działała bez Ciebie.</p>
+  <p class="fine">Liczby z wersji 0.6.3.</p>
+  <ul class="toc"><li><a href="#first-steps">Co robić przez pierwsze 20 minut?</a></li><li><a href="#products">Co opłaca się drukować?</a></li><li><a href="#filaments">Jakie są filamenty i czego wymagają?</a></li><li><a href="#spaghetti">Dlaczego wydruk zamienia się w spaghetti?</a></li><li><a href="#crew">Kogo zatrudnić najpierw?</a></li><li><a href="#selling">Co robić, gdy półka jest pełna?</a></li><li><a href="#fairs">Które targi wybrać?</a></li><li><a href="#second-hall">Co jest po garażu?</a></li></ul>
+  <section id="first-steps">
+    <h2>Co robić przez pierwsze 20 minut?</h2>
+    
+    <ol class="steps"><li><span>Dotknij drukarki i uruchom pierwszy wydruk. Breloczek z imieniem zajmuje kilka sekund i zużywa mało filamentu.</span></li><li><span>Przyjmij pierwsze zlecenie z tablicy nad biurkiem. Firmy płacą od razu po wysłaniu i więcej niż sklep.</span></li><li><span>Resztę wydruków zostaw na półce. Sprzedają się same.</span></li><li><span>Kup drugą drukarkę, gdy tylko Cię na nią stać. Więcej drukarek to większe zlecenia na czas.</span></li><li><span>Gdy półka się zapełni, spakuj busa na jarmark lokalny. Ludzie płacą tam nawet ×4 więcej niż w sklepie, a stoisko kosztuje tylko $20.</span></li><li><span>Zatrudnij operatora, a potem zaopatrzeniowca. Operator zdejmuje wydruki i wznawia druk, zaopatrzeniowiec pilnuje filamentu.</span></li></ol>
+    
+    
+    
+  </section>
+  <section id="products">
+    <h2>Co opłaca się drukować?</h2>
+    <p>Nowe produkty odblokowują się wraz z łącznymi zarobkami. Późniejsze drukują się dłużej, a najlepsze dają kilka razy więcej z grama filamentu.</p>
+    
+    
+    <div class="tbl"><table>
+      <thead><tr><th scope="col">Produkt</th><th scope="col">Filament</th><th scope="col">Gramy</th><th scope="col">Czas druku</th><th scope="col">Cena bazowa</th><th scope="col">Od zarobków</th></tr></thead>
+      <tbody><tr><th scope="row">Breloczek z imieniem</th><td>PLA</td><td>12 g</td><td>6 s</td><td>$5</td><td>od startu</td></tr>
+      <tr><th scope="row">Podstawka pod telefon</th><td>PLA</td><td>45 g</td><td>14 s</td><td>$14</td><td>$25</td></tr>
+      <tr><th scope="row">Smok flexi</th><td>PLA</td><td>38 g</td><td>18 s</td><td>$20</td><td>$70</td></tr>
+      <tr><th scope="row">Wieszak na słuchawki</th><td>PETG</td><td>60 g</td><td>20 s</td><td>$27</td><td>$120</td></tr>
+      <tr><th scope="row">Doniczka z podstawką</th><td>PLA</td><td>95 g</td><td>28 s</td><td>$32</td><td>$300</td></tr>
+      <tr><th scope="row">Organizer modułowy</th><td>PETG</td><td>70 g</td><td>24 s</td><td>$30</td><td>$450</td></tr>
+      <tr><th scope="row">Część zamienna TPU</th><td>TPU</td><td>35 g</td><td>26 s</td><td>$42</td><td>$600</td></tr>
+      <tr><th scope="row">Tabliczka z imieniem 2-kolor</th><td>PLA (drukarka wielokolorowa)</td><td>55 g</td><td>30 s</td><td>$55</td><td>$1200</td></tr>
+      <tr><th scope="row">Figurka do gier</th><td>PLA (drukarka wielokolorowa)</td><td>120 g</td><td>45 s</td><td>$120</td><td>$1800</td></tr>
+      <tr><th scope="row">Wieża do kości RPG</th><td>PLA</td><td>160 g</td><td>55 s</td><td>$95</td><td>$2500</td></tr>
+      <tr><th scope="row">Lampka litofanowa</th><td>PLA</td><td>90 g</td><td>50 s</td><td>$110</td><td>$3500</td></tr>
+      <tr><th scope="row">Obudowa ASA (outdoor)</th><td>ASA</td><td>200 g</td><td>60 s</td><td>$200</td><td>$5000</td></tr>
+      <tr><th scope="row">Rama drona PA-CF</th><td>PA-CF</td><td>150 g</td><td>80 s</td><td>$440</td><td>$15 000</td></tr></tbody>
+    </table></div>
+    
+  </section>
+  <section id="filaments">
+    <h2>Jakie są filamenty i czego wymagają?</h2>
+    <p>Każdy materiał ma własne ryzyko nieudanego wydruku. PETG, TPU i PA-CF chłoną też wilgoć, więc przydaje się suszarka.</p>
+    
+    
+    <div class="tbl"><table>
+      <thead><tr><th scope="col">Filament</th><th scope="col">Szpula (1 kg)</th><th scope="col">Ryzyko awarii</th><th scope="col">Chłonie wilgoć</th><th scope="col">Wymaga</th><th scope="col">Od zarobków</th></tr></thead>
+      <tbody><tr><th scope="row">PLA</th><td>$20</td><td>×1</td><td>nie</td><td>nic specjalnego</td><td>od startu</td></tr>
+      <tr><th scope="row">PETG</th><td>$26</td><td>×1.1</td><td>tak</td><td>nic specjalnego</td><td>$150</td></tr>
+      <tr><th scope="row">TPU</th><td>$42</td><td>×1.6</td><td>tak</td><td>direct drive</td><td>$600</td></tr>
+      <tr><th scope="row">ASA</th><td>$48</td><td>×1.4</td><td>nie</td><td>zamknięta komora</td><td>$5000</td></tr>
+      <tr><th scope="row">PA-CF</th><td>$95</td><td>×1.3</td><td>tak</td><td>dysza hartowana</td><td>$15 000</td></tr></tbody>
+    </table></div>
+    
+  </section>
+  <section id="spaghetti">
+    <h2>Dlaczego wydruk zamienia się w spaghetti?</h2>
+    <p>Nieudany wydruk to spaghetti, tak jak w prawdziwym druku 3D: plastik nie trafia w model i zwija się w pętle. Tracisz filament i musisz wyczyścić stół.</p>
+    <p>Ryzyko rośnie przy trudnym materiale, rozkalibrowanej lub zużytej drukarce, wilgotnym filamencie i kocie na stole. Często kalibruj tanie drukarki, susz filament i przeganiaj kota.</p>
+    <p>Brak prądu niszczy wszystkie trwające wydruki. UPS podtrzymuje drukarki przez jakiś czas.</p>
+    
+    
+    
+    
+  </section>
+  <section id="crew">
+    <h2>Kogo zatrudnić najpierw?</h2>
+    <p>Najpierw operatora, potem zaopatrzeniowca. Bez niego farma staje, gdy skończy się filament, a pensje i tak lecą. Pensje pobierane są co minutę.</p>
+    
+    
+    <div class="tbl"><table>
+      <thead><tr><th scope="col">Rola</th><th scope="col">Co robi</th><th scope="col">Zatrudnienie</th><th scope="col">Pensja na minutę</th><th scope="col">Od zarobków</th></tr></thead>
+      <tbody><tr><th scope="row">Operator drukarek</th><td>Zdejmuje gotowe wydruki do magazynu, od razu wznawia to samo zlecenie, wymienia puste szpule.</td><td>$300</td><td>$6</td><td>$250</td></tr>
+      <tr><th scope="row">Technik</th><td>Czyści spaghetti i wznawia druk, wymienia puste szpule.</td><td>$800</td><td>$10</td><td>$900</td></tr>
+      <tr><th scope="row">Zaopatrzeniowiec</th><td>Pilnuje zapasu filamentu: gdy na półce brakuje, zamawia szpule przy komputerze i zakłada je w pustych drukarkach.</td><td>$500</td><td>$7</td><td>$600</td></tr>
+      <tr><th scope="row">Handlowiec</th><td>Przyjmuje i wysyła zlecenia B2B. Przy biurku przyspiesza sklep o 30%.</td><td>$1500</td><td>$15</td><td>$2500</td></tr>
+      <tr><th scope="row">Wykańczacz</th><td>Pracuje w pracowni: szlifuje, maluje i montuje wolne wyroby z magazynu — zawsze te, na których zarobisz najwięcej.</td><td>$1200</td><td>$9</td><td>$1500</td></tr>
+      <tr><th scope="row">Kierownik produkcji</th><td>Sam ustawia plany drukarek: najlepiej płatne produkty, na które jest filament, rozłożone na kilka rodzajów. Nowy produkt w sklepie? Przestawi drukarki.</td><td>$3000</td><td>$20</td><td>$5000</td></tr></tbody>
+    </table></div>
+    
+  </section>
+  <section id="selling">
+    <h2>Co robić, gdy półka jest pełna?</h2>
+    <p>Pełna półka zatrzymuje drukarki. Masz cztery wyjścia:</p>
+    
+    <ul class="dots"><li>targi: najlepsze ceny, ale nie ma Cię przez kilka minut</li><li>zlecenia od firm: partia na termin; dowieź na czas, a klient wróci z większym zamówieniem</li><li>hurtownik: bierze od ręki cały wolny zapas produktu, za połowę ceny</li><li>większe regały, w Ulepszeniach</li></ul>
+    
+    <p>Marketplace pobiera prowizję. Później możesz otworzyć własny sklep: nie ma prowizji, ale potrzebuje znanej marki.</p>
+  </section>
+  <section id="fairs">
+    <h2>Które targi wybrać?</h2>
+    <p>Na każdych targach ludzie szukają czegoś innego, więc pakuj się pod publiczność: figurki na konwent fantastyki, prezenty na jarmark świąteczny, części techniczne na targi przemysłowe. Targi otwierają się po zarobieniu $1500 albo wcześniej, gdy zapełni się półka.</p>
+    
+    
+    <div class="tbl"><table>
+      <thead><tr><th scope="col">Targi</th><th scope="col">Stoisko</th><th scope="col">Ceny</th><th scope="col">Czas wyjazdu</th><th scope="col">Od zarobków</th></tr></thead>
+      <tbody><tr><th scope="row">Jarmark lokalny</th><td>$20</td><td>×4</td><td>3 min</td><td>od startu</td></tr>
+      <tr><th scope="row">Konwent fantastyki</th><td>$150</td><td>×1.8</td><td>5 min</td><td>$1500</td></tr>
+      <tr><th scope="row">Jarmark świąteczny</th><td>$250</td><td>×2</td><td>5 min</td><td>$3000</td></tr>
+      <tr><th scope="row">Targi przemysłowe</th><td>$400</td><td>×1.6</td><td>6 min</td><td>$5000</td></tr></tbody>
+    </table></div>
+    
+  </section>
+  <section id="second-hall">
+    <h2>Co jest po garażu?</h2>
+    <p>Gdy zarobisz łącznie $250 000, działka obok trafia na sprzedaż: hala przemysłowa za $225 000. Stoją w niej automatyczne szafy, każda z 9 drukarkami i ramieniem robota. Hala ma własny zespół i klientów przemysłowych.</p>
+    <p>Nie ma tam półek ani noszenia. Każda szafa zbiera części w magazynku, a Ty wysyłasz je partiami.</p>
+    
+    
+    
+    
+  </section>
+  <section>
+    <h2>Zagraj teraz</h2>
+    <p>Gra jest darmowa w przeglądarce i w Google Play.</p>
+    <div class="stores ">
+    <a class="store" href="/pl/web/" rel="noopener"><svg class="ico" viewBox="0 0 12 12" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M2 0h1v1h-1zM2 1h2v1h-2zM2 2h3v1h-3zM2 3h4v1h-4zM2 4h5v1h-5zM2 5h6v1h-6zM2 6h6v1h-6zM2 7h5v1h-5zM2 8h4v1h-4zM2 9h3v1h-3zM2 10h2v1h-2zM2 11h1v1h-1z"/></svg><span class="sb-txt"><b>Graj teraz</b><small>w przeglądarce · też na iPhonie</small></span></a>
+    <span class="store is-soon" aria-disabled="true"><svg class="ico" viewBox="0 0 12 12" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M0 1h12v1h-12zM0 2h1v1h-1zM11 2h1v1h-1zM0 3h1v1h-1zM11 3h1v1h-1zM0 4h1v1h-1zM11 4h1v1h-1zM0 5h1v1h-1zM11 5h1v1h-1zM0 6h1v1h-1zM11 6h1v1h-1zM0 7h12v1h-12zM5 8h2v1h-2zM3 9h6v1h-6z"/><path fill="#f0b93f" d="M2 3h2v1h-2zM2 4h4v1h-4z"/></svg><span class="sb-txt"><b>Steam</b><small>Wkrótce</small></span></span>
+    <a class="store" href="https://play.google.com/store/apps/details?id=com.spaghettiinc.game" rel="noopener"><svg class="ico" viewBox="0 0 12 12" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M3 0h6v1h-6zM3 1h1v1h-1zM8 1h1v1h-1zM3 2h1v1h-1zM8 2h1v1h-1zM3 3h1v1h-1zM8 3h1v1h-1zM3 4h1v1h-1zM8 4h1v1h-1zM3 5h1v1h-1zM8 5h1v1h-1zM3 6h1v1h-1zM8 6h1v1h-1zM3 7h1v1h-1zM8 7h1v1h-1zM3 8h6v1h-6zM3 9h2v1h-2zM7 9h2v1h-2zM3 10h6v1h-6z"/><path fill="#f0b93f" d="M5 2h2v1h-2zM5 3h2v1h-2z"/></svg><span class="sb-txt"><b>Google Play</b><small>Android</small></span></a>
+    <a class="store" href="https://tiny-ledger.itch.io/spaghetti-inc" rel="noopener"><svg class="ico" viewBox="0 0 12 12" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M1 2h10v1h-10zM0 3h12v1h-12zM0 4h2v1h-2zM3 4h6v1h-6zM10 4h2v1h-2zM0 5h1v1h-1zM4 5h4v1h-4zM9 5h1v1h-1zM11 5h1v1h-1zM0 6h2v1h-2zM3 6h6v1h-6zM10 6h2v1h-2zM0 7h12v1h-12zM0 8h3v1h-3zM9 8h3v1h-3zM1 9h1v1h-1zM10 9h1v1h-1z"/><path fill="#f0b93f" d="M9 4h1v1h-1zM8 5h1v1h-1zM10 5h1v1h-1zM9 6h1v1h-1z"/></svg><span class="sb-txt"><b>itch.io</b><small>Tiny Ledger</small></span></a>
+  </div>
+  </section>
+</article>
+</main>
+<footer class="footer">
+  <div class="wrap footer-in">
+    <a class="studio" href="https://tiny-ledger.itch.io/" rel="noopener">
+      <span class="studio-by">Gra studia</span>
+      <img src="/img/tiny-ledger.png" width="300" height="124" alt="Tiny Ledger" loading="lazy">
+    </a>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="/pl/guide/">Poradnik</a>
+      <a href="/pl/privacy/">Polityka prywatności</a>
+      <a href="/pl/terms/">Regulamin</a>
+      <a href="/pl/delete-account/">Usuwanie konta</a>
+      <a href="/pl/presskit/">Dla prasy</a>
+      <a href="/pl/changelog/">Historia zmian</a>
+      <a href="https://tiny-ledger.itch.io/spaghetti-inc" rel="noopener">itch.io</a>
+      <a href="https://discord.gg/aFEzVRhqXd" rel="noopener">Discord</a>
+      <a href="https://www.youtube.com/@TinyLedgerStudio" rel="noopener">YouTube</a>
+    </nav>
+    <p class="fine">© 2026 Tiny Ledger · Ta strona nie używa cookies ani trackerów.</p>
+  </div>
+</footer>
+</body>
+</html>

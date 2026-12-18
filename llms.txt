@@ -3,7 +3,7 @@
 > Spaghetti Inc. — 3D Print Tycoon is a cozy pixel-art business game about running a 3D printing farm. You start with one printer in a garage and grow a hall on several floors, with a crew, company clients, market fairs, your own web shop and brand. It is made by Tiny Ledger, a small independent studio.
 
 - Genre: tycoon / business simulation / idle, pixel art, single player
-- Platforms: web browser (PC, Android, iPhone, iPad), Windows, Linux (AppImage, .deb), Android (APK). Steam and Google Play versions are coming.
+- Platforms: web browser (PC, Android, iPhone, iPad), Windows, Linux (AppImage, .deb), Android (Google Play). A Steam version is coming.
 - Price: free public beta. No ads in the browser and PC versions; on Android only optional rewarded ads.
 - Languages: English, Polish
 - Developer: Tiny Ledger (https://tiny-ledger.itch.io/)
@@ -15,10 +15,13 @@
 - [Website (English)](https://spaghettiinc.cloud/)
 - [Strona (polski)](https://spaghettiinc.cloud/pl/)
 - [How to play in the browser, iPhone and iPad](https://spaghettiinc.cloud/web/)
-- [Downloads for Windows, Linux and Android (itch.io)](https://tiny-ledger.itch.io/spaghetti-inc)
+- [Beginner's guide: products, filaments, crew, fairs](https://spaghettiinc.cloud/guide/)
+- [Android app on Google Play](https://play.google.com/store/apps/details?id=com.spaghettiinc.game)
+- [Downloads for Windows and Linux (itch.io)](https://tiny-ledger.itch.io/spaghetti-inc)
 - [Press kit: facts, screenshots, logos, trailer](https://spaghettiinc.cloud/presskit/)
 - [Update log: every version since the first](https://spaghettiinc.cloud/changelog/)
 - [Discord community](https://discord.gg/aFEzVRhqXd)
+- [YouTube channel](https://www.youtube.com/@TinyLedgerStudio)
 - [Privacy policy](https://spaghettiinc.cloud/privacy/)
 - [Terms of service](https://spaghettiinc.cloud/terms/)
 
@@ -30,6 +33,7 @@
 - Reacts to stories: a product going viral and the knock-offs that follow, a filament crisis, power cuts, customer reviews.
 - Comes back daily: an order of the day sized to the farm, a streak bonus, a trend of the week and a weekly global ranking.
 - The farm keeps working while the game is closed (up to 8 hours, at half pace).
+- Late game: an industrial hall next to the garage, with automatic cabinets of 9 printers and a robot arm each, its own crew and industrial clients.
 
 ## Progress of an active player (real saves of the developers' test bot)
 
@@ -37,6 +41,102 @@
 - 1 hour of play: 8 printers, 2 floors, crew of 4, $11,397 earned. Companies order batches of parts with a deadline. The crew starts to carry the work.
 - 2 hours of play: 16 printers, 4 floors, crew of 8, $113,293 earned. Your own web shop and brand, and a finishing workshop that turns prints into premium products.
 - 5 hours of play: 24 printers, 6 floors, crew of 8, $1,376,455 earned. Six floors of printers, a full crew and over a million dollars earned.
+
+## Beginner's guide
+
+Short answer: take small company orders first, go to the local market as soon as your shelf fills up, buy a second printer, then hire an operator and a buyer so the farm runs without you.
+
+Numbers from version 0.6.3.
+
+### What should I do in the first 20 minutes?
+
+1. Tap the printer and start your first print. A name keychain takes a few seconds and little filament.
+2. Accept the first order on the board above the desk. Company orders pay as soon as you send them, and more than the shop does.
+3. Let the other prints go to the shelf. They sell on their own.
+4. Buy a second printer once you have the money. More printers mean bigger orders finished on time.
+5. When the shelf fills up, pack the van for the local market. People there pay up to ×4 the shop price and the stall costs only $20.
+6. Hire an operator, then a buyer. The operator clears and restarts printers, the buyer keeps filament in stock.
+
+### What is worth printing?
+
+New products unlock with the total money you have earned. Later ones take longer, and the best of them pay several times more per gram of filament.
+
+| Product | Filament | Grams | Print time | Base price | Unlocks at |
+| --- | --- | --- | --- | --- | --- |
+| Name keychain | PLA | 12 g | 6 s | $5 | start |
+| Phone stand | PLA | 45 g | 14 s | $14 | $25 |
+| Flexi dragon | PLA | 38 g | 18 s | $20 | $70 |
+| Headphone hook | PETG | 60 g | 20 s | $27 | $120 |
+| Planter with tray | PLA | 95 g | 28 s | $32 | $300 |
+| Modular organizer | PETG | 70 g | 24 s | $30 | $450 |
+| TPU spare part | TPU | 35 g | 26 s | $42 | $600 |
+| 2-color nameplate | PLA (multicolour printer) | 55 g | 30 s | $55 | $1,200 |
+| Gaming mini | PLA (multicolour printer) | 120 g | 45 s | $120 | $1,800 |
+| RPG dice tower | PLA | 160 g | 55 s | $95 | $2,500 |
+| Lithophane lamp | PLA | 90 g | 50 s | $110 | $3,500 |
+| ASA outdoor case | ASA | 200 g | 60 s | $200 | $5,000 |
+| PA-CF drone frame | PA-CF | 150 g | 80 s | $440 | $15,000 |
+
+### Which filaments are there, and what do they need?
+
+Every material has its own risk of a failed print. PETG, TPU and PA-CF also soak up moisture, so a filament dryer helps.
+
+| Filament | Spool (1 kg) | Failure risk | Absorbs moisture | Needs | Unlocks at |
+| --- | --- | --- | --- | --- | --- |
+| PLA | $20 | ×1 | no | nothing special | start |
+| PETG | $26 | ×1.1 | yes | nothing special | $150 |
+| TPU | $42 | ×1.6 | yes | direct drive | $600 |
+| ASA | $48 | ×1.4 | no | enclosed chamber | $5,000 |
+| PA-CF | $95 | ×1.3 | yes | hardened nozzle | $15,000 |
+
+### Why do prints turn into spaghetti?
+
+A failed print is called spaghetti, as in real 3D printing: the plastic misses the model and piles up in loops. You lose the filament and have to clear the bed.
+
+The risk grows with a difficult material, an uncalibrated or worn printer, damp filament, and a cat on the print bed. Calibrate cheap printers often, dry your filament, and shoo the cat.
+
+A power cut ruins every print that is running. A UPS keeps the printers going for a while.
+
+### Who should I hire first?
+
+Start with the operator, then the buyer. Without a buyer the farm stops when the filament runs out, and wages are still paid. Wages are charged every minute.
+
+| Role | What they do | Hiring | Wage per minute | Unlocks at |
+| --- | --- | --- | --- | --- |
+| Printer operator | Takes finished prints to storage, restarts the same job right away, swaps empty spools. | $300 | $6 | $250 |
+| Technician | Clears spaghetti and restarts prints, swaps empty spools. | $800 | $10 | $900 |
+| Buyer | Watches the filament stock: when the shelf runs low, orders spools at the computer and loads them into empty printers. | $500 | $7 | $600 |
+| Salesperson | Takes on and ships B2B orders. At the desk, speeds up the shop by 30%. | $1,500 | $15 | $2,500 |
+| Finisher | Works in the workshop: sands, paints and assembles free stock — always the pieces that earn the most. | $1,200 | $9 | $1,500 |
+| Production manager | Sets the printers' plans himself: the best-paying products there is filament for, spread over a few kinds. A new product unlocked? He moves printers to it. | $3,000 | $20 | $5,000 |
+
+### What do I do when the shelf is full?
+
+A full shelf stops the printers. You have four ways out:
+
+- a fair: the best prices, but you are away for a few minutes
+- company orders: a batch by a deadline; deliver on time and the client comes back with bigger orders
+- the wholesaler: takes all free stock of a product at once, for half the price
+- bigger racks, in Upgrades
+
+The marketplace takes a commission. Later you can open your own shop, which has no commission but needs a known brand.
+
+### Which fair should I choose?
+
+Fairs differ in what people want to buy, so pack for the crowd: figurines for the fantasy convention, gifts for the Christmas market, technical parts for the industry fair. Fairs open once you have earned $1,500, or earlier if your shelf gets full.
+
+| Fair | Stall | Prices | Time away | Unlocks at |
+| --- | --- | --- | --- | --- |
+| Local market | $20 | ×4 | 3 min | start |
+| Fantasy con | $150 | ×1.8 | 5 min | $1,500 |
+| Christmas market | $250 | ×2 | 5 min | $3,000 |
+| Industry expo | $400 | ×1.6 | 6 min | $5,000 |
+
+### What comes after the garage?
+
+After $250,000 earned in total, the plot next door is for sale: an industrial hall for $225,000. It holds automatic cabinets with 9 printers and a robot arm each, its own crew and industrial clients.
+
+There are no shelves and no carrying there. Each cabinet collects parts in its magazine and you send them out in batches.
 
 ## FAQ
 
@@ -58,7 +158,7 @@ No. The game explains filament, calibration and failed prints (the famous spaghe
 
 ### Does the farm work while I am away?
 
-Yes. Your printers and crew keep working for up to 8 hours while the game is closed, at half pace, and the game shows what you earned when you come back.
+Yes. Your printers and crew keep working for up to 8 hours while the game is closed, at half pace for the first 2 hours and slower after that, and the game shows what you earned when you come back.
 
 ### What is there to come back for every day?
 
@@ -94,7 +194,7 @@ Nie. Gra sama tłumaczy filament, kalibrację i nieudane wydruki (słynne spaghe
 
 ### Czy farma pracuje, gdy mnie nie ma?
 
-Tak. Drukarki i ekipa pracują do 8 godzin po zamknięciu gry, w połowie tempa, a po powrocie gra pokazuje, ile zarobiłeś.
+Tak. Drukarki i ekipa pracują do 8 godzin po zamknięciu gry: przez pierwsze 2 godziny w połowie tempa, potem wolniej, a po powrocie gra pokazuje, ile zarobiłeś.
 
 ### Po co wracać codziennie?
 
