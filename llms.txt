@@ -46,7 +46,7 @@
 
 Short answer: take small company orders first, go to the local market as soon as your shelf fills up, buy a second printer, then hire an operator and a buyer so the farm runs without you.
 
-Numbers from version 0.6.3.
+Numbers from version 0.6.4.
 
 ### What should I do in the first 20 minutes?
 
@@ -124,6 +124,8 @@ The marketplace takes a commission. Later you can open your own shop, which has 
 ### Which fair should I choose?
 
 Fairs differ in what people want to buy, so pack for the crowd: figurines for the fantasy convention, gifts for the Christmas market, technical parts for the industry fair. Fairs open once you have earned $1,500, or earlier if your shelf gets full.
+
+Fairs grow with your company: from $100K, $1M and $10M earned in total the van, the crowd and the prices get bigger, and the stall costs more. The table shows the first level.
 
 | Fair | Stall | Prices | Time away | Unlocks at |
 | --- | --- | --- | --- | --- |
