@@ -46,7 +46,7 @@
 
 Short answer: take small company orders first, go to the local market as soon as your shelf fills up, buy a second printer, then hire an operator and a buyer so the farm runs without you.
 
-Numbers from version 0.6.9.
+Numbers from version 0.7.0.
 
 ### What should I do in the first 20 minutes?
 
@@ -172,7 +172,7 @@ Saves carry over between beta versions. Progress will be reset once, at version 
 
 ### Which languages does it support?
 
-English and Polish.
+English, Polish and German.
 
 ## Po polsku
 
@@ -208,4 +208,4 @@ Zapisy przechodzą między wersjami bety. Postęp zostanie wyzerowany raz, w wer
 
 ### W jakich językach jest gra?
 
-Po polsku i po angielsku.
+Po polsku, po angielsku i po niemiecku.
