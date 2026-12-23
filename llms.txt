@@ -46,7 +46,7 @@
 
 Short answer: take small company orders first, go to the local market as soon as your shelf fills up, buy a second printer, then hire an operator and a buyer so the farm runs without you.
 
-Numbers from version 0.7.2.
+Numbers from version 0.7.3.
 
 ### What should I do in the first 20 minutes?
 
@@ -75,6 +75,9 @@ New products unlock with the total money you have earned. Later ones take longer
 | RPG dice tower | PLA | 160 g | 55 s | $95 | $2,500 |
 | Lithophane lamp | PLA | 90 g | 50 s | $110 | $3,500 |
 | ASA outdoor case | ASA | 200 g | 60 s | $200 | $5,000 |
+| Bauble with a name | PLA | 20 g | 10 s | $11 | start |
+| Christmas tree topper star | PETG | 70 g | 26 s | $36 | $400 |
+| Nutcracker | PLA (multicolour printer) | 150 g | 60 s | $160 | $2,500 |
 | PA-CF drone frame | PA-CF | 150 g | 80 s | $440 | $15,000 |
 
 ### Which filaments are there, and what do they need?
