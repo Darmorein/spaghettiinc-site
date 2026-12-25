@@ -350,6 +350,17 @@ section { padding: 96px 0; position: relative; }
 .plat-txt .lead { color: var(--text); }
 
 /* call to action with the fair street */
+.support-in { display: grid; grid-template-columns: 240px minmax(0, 620px); gap: 56px; align-items: end; justify-content: center; }
+.support { padding-bottom: 0; }
+.support img { width: 240px; height: auto; image-rendering: pixelated; }
+.support-in > div { padding-bottom: 72px; }
+.support .lead { margin: 0 0 26px; }
+.support .hint { margin: 20px 0 0; }
+@media (max-width: 760px) {
+  .support-in { grid-template-columns: 1fr; gap: 32px; }
+  .support-in > div { padding-bottom: 0; }
+  .support img { width: 170px; order: 2; }
+}
 .cta { padding-bottom: 0; overflow: hidden; }
 .cta .lead { max-width: 44ch; margin: 0 auto 32px; }
 .street { position: relative; height: 250px; margin-top: 56px; border-bottom: 20px solid var(--wood-dk); }
