@@ -46,7 +46,7 @@
 
 Short answer: take small company orders first, go to the local market as soon as your shelf fills up, buy a second printer, then hire an operator and a buyer so the farm runs without you.
 
-Numbers from version 0.8.0.
+Numbers from version 0.8.1.
 
 ### What should I do in the first 20 minutes?
 
