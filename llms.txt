@@ -174,6 +174,10 @@ An order of the day sized to your farm, a streak bonus for delivering it day aft
 
 Saves carry over between beta versions. Progress will be reset once, at version 1.0.
 
+### What music is in the game?
+
+Calm lo-fi and chillhop on the farm, and something livelier at the fairs. People made it, not AI. Three tracks by omfgdude come from OpenGameArt and are free for everyone to use (CC0): Chill lofi inspired, lofi again and lofi hip hop loop. The rest is licensed from Envato Elements: Lofi and Cozy Lofi by teslasounds, Cozy Lofi by newsense, Ambient Chillhop by Sawtooz, A Chillhop by Antracto, Funky Shopping by SVAudio_Group and Happy Fun Summer Carnival by puremusic. The hum of the printers was recorded on real machines: one recording is by Darmor, the other by gestadieu from Freesound (CC0).
+
 ### Which languages does it support?
 
 English, Polish and German.
@@ -209,6 +213,10 @@ Codziennie czeka zlecenie dnia dopasowane do Twojej farmy, seria z premią za do
 ### Czy postęp przejdzie do kolejnych wersji?
 
 Zapisy przechodzą między wersjami bety. Postęp zostanie wyzerowany raz, w wersji 1.0.
+
+### Jaka muzyka gra w tle?
+
+Na farmie spokojne lo-fi i chillhop, a na targach coś żywszego. Zrobili ją ludzie, nie AI. Trzy utwory omfgdude pochodzą z OpenGameArt i każdy może z nich korzystać za darmo (CC0): Chill lofi inspired, lofi again i lofi hip hop loop. Reszta jest na licencji Envato Elements: Lofi i Cozy Lofi (teslasounds), Cozy Lofi (newsense), Ambient Chillhop (Sawtooz), A Chillhop (Antracto), Funky Shopping (SVAudio_Group) i Happy Fun Summer Carnival (puremusic). Szum drukarek nagrano na prawdziwych maszynach: jedno nagranie zrobił Darmor, drugie gestadieu z Freesound (CC0).
 
 ### W jakich językach jest gra?
 
