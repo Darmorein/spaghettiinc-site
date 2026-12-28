@@ -144,6 +144,19 @@ After $250,000 earned in total, the plot next door is for sale: an industrial ha
 
 There are no shelves and no carrying there. Each cabinet collects parts in its magazine and you send them out in batches.
 
+### What happens when I ring the bell?
+
+With 9 cabinets in hall 2 and one finished big project, the company can go public. You ring the bell, the price moves, and you say when to sell. You never get less than the company is worth.
+
+Then you open the next company in one of five trades: a confectionery, a jeweller, motorsport, robots or the garage once more. You start in a garage again, but it goes much faster. You bring along:
+
+- one favourite printer and your farm software
+- yourself, your pets and the old crew
+- a bonus for good: everything the next company sells pays more
+- your album, outfits and Premium
+
+Money, the other printers, the floors and hall 2 stay with the old company. A sale cannot be undone, but you can keep the old company in the archive and go on playing it. Nobody has to sell: the bell waits, and the company keeps earning.
+
 ## FAQ
 
 ### What is Spaghetti Inc.?
@@ -169,6 +182,10 @@ Yes. Your printers and crew keep working for up to 24 hours while the game is cl
 ### What is there to come back for every day?
 
 An order of the day sized to your farm, a streak bonus for delivering it day after day, a trend of the week that changes product prices, and a weekly global ranking.
+
+### What is there after the first company?
+
+A second half of the game. Once hall 2 has 9 cabinets and one big project is finished, you can take the company public, sell it and open the next one as a confectionery, a jeweller, a motorsport workshop, a robot maker or a garage once more. It takes many hours to get there. If you would rather have a look now, the main menu has a ready company that stands right before the bell.
 
 ### Will my progress carry over?
 
@@ -209,6 +226,10 @@ Tak. Drukarki i ekipa pracują do 24 godzin po zamknięciu gry: przez pierwsze 2
 ### Po co wracać codziennie?
 
 Codziennie czeka zlecenie dnia dopasowane do Twojej farmy, seria z premią za dowożenie go dzień po dniu, trend tygodnia zmieniający ceny produktów i tygodniowy ranking globalny.
+
+### Co jest po pierwszej firmie?
+
+Druga połowa gry. Gdy hala 2 ma 9 szaf, a jeden wielki projekt jest skończony, możesz wejść na giełdę, sprzedać firmę i otworzyć następną: cukiernię, pracownię jubilerską, motorsport, roboty albo garaż od nowa. Dojście tam zajmuje wiele godzin. Jeśli wolisz zajrzeć od razu, w menu głównym czeka gotowa firma, która stoi tuż przed dzwonem.
 
 ### Czy postęp przejdzie do kolejnych wersji?
 
