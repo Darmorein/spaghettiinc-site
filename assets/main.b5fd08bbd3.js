@@ -1,5 +1,8 @@
 // spaghettiinc.cloud — small progressive enhancements, no dependencies, no tracking.
 (() => {
+  // An Android phone: the app first, the browser under it (style.css .android).
+  if (/Android/i.test(navigator.userAgent)) document.documentElement.classList.add('android');
+
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // Feature loops: play only while on screen (or show controls when motion is reduced).

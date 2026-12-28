@@ -46,7 +46,7 @@
 
 Short answer: take small company orders first, go to the local market as soon as your shelf fills up, buy a second printer, then hire an operator and a buyer so the farm runs without you.
 
-Numbers from version 0.9.9.
+Numbers from version 0.9.10.
 
 ### What should I do in the first 20 minutes?
 
@@ -172,7 +172,7 @@ An order of the day sized to your farm, a streak bonus for delivering it day aft
 
 ### Will my progress carry over?
 
-Saves carry over between beta versions. Progress will be reset once, at version 1.0.
+Yes. Saves carry over between beta versions. At version 1.0 everyone starts a new company, and your current one moves to the archive: you can open it and play on whenever you like. Premium, season rewards and your looks stay.
 
 ### What music is in the game?
 
@@ -212,7 +212,7 @@ Codziennie czeka zlecenie dnia dopasowane do Twojej farmy, seria z premią za do
 
 ### Czy postęp przejdzie do kolejnych wersji?
 
-Zapisy przechodzą między wersjami bety. Postęp zostanie wyzerowany raz, w wersji 1.0.
+Tak. Zapisy przechodzą między wersjami bety. W wersji 1.0 każdy zakłada nową firmę, a obecna trafia do archiwum: możesz ją otworzyć i grać w niej dalej, kiedy chcesz. Premium, nagrody z sezonów i wygląd zostają.
 
 ### Jaka muzyka gra w tle?
 
