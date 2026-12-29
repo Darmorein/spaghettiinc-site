@@ -1,7 +1,7 @@
 // spaghettiinc.cloud — small progressive enhancements, no dependencies, no tracking.
 (() => {
-  // An Android phone: the app first, the browser under it (style.css .android).
-  if (/Android/i.test(navigator.userAgent)) document.documentElement.classList.add('android');
+  // An iPhone or iPad (which says it is a Mac): the App Store first, Google Play second (style.css .ios).
+  if (/iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1)) document.documentElement.classList.add('ios');
 
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 

@@ -602,7 +602,15 @@ mark.todo { background: rgba(255, 93, 115, .16); color: #ff9aa8; padding: 0 4px;
 .log-entry ul { margin: 0; padding-left: 1.2em; }
 .log-entry li { margin: .3em 0; }
 
-/* An Android phone: Google Play is the button, the browser a quiet second one. */
-.android .stores .s-play { order: -1; background: var(--teal); box-shadow: inset calc(var(--px) * -1) calc(var(--px) * -1) 0 var(--teal-dk), inset var(--px) var(--px) 0 #b5f3e8; padding-block: 20px; }
-.android .stores .s-web { background: transparent; color: var(--muted); box-shadow: inset 0 0 0 var(--px) var(--line, #4d4468); padding-block: 8px; }
-.android .stores .s-web .ico { width: 20px; height: 20px; }
+/* Where to play: Google Play loudest, the App Store next, the browser quiet. An iPhone swaps the first two. */
+.stores { align-items: center; }
+.stores .s-play, .ios .stores .s-ios { background: var(--teal); color: var(--ink); box-shadow: inset calc(var(--px) * -1) calc(var(--px) * -1) 0 var(--teal-dk), inset var(--px) var(--px) 0 #b5f3e8; padding: 20px 30px 23px; }
+.stores .s-play:hover, .ios .stores .s-ios:hover { background: #8be6d8; }
+.stores .s-play .sb-txt b, .ios .stores .s-ios .sb-txt b { font-size: 25px; }
+.ios .stores .s-ios { order: -1; }
+.ios .stores .s-play { background: var(--gold); box-shadow: inset calc(var(--px) * -1) calc(var(--px) * -1) 0 var(--gold-dk), inset var(--px) var(--px) 0 var(--gold-lt); padding: 12px 22px 15px; }
+.ios .stores .s-play .sb-txt b { font-size: 20px; }
+.stores .s-web { background: transparent; color: var(--muted); box-shadow: inset 0 0 0 var(--px) var(--edge-lt); padding: 8px 16px 10px; min-width: 0; }
+.stores .s-web:hover { background: transparent; color: var(--text); }
+.stores .s-web .ico { width: 20px; height: 20px; }
+.stores .s-web .sb-txt b { font-size: 16px; }
