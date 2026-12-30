@@ -25,6 +25,8 @@
 - [YouTube channel](https://www.youtube.com/@TinyLedgerStudio)
 - [Privacy policy](https://spaghettiinc.cloud/privacy/)
 - [Terms of service](https://spaghettiinc.cloud/terms/)
+- [Pricing](https://spaghettiinc.cloud/pricing/)
+- [Refund policy](https://spaghettiinc.cloud/refunds/)
 
 ## What the player does
 
@@ -110,7 +112,7 @@ Start with the operator, then the buyer. Without a buyer the farm stops when the
 | Printer operator | Takes finished prints to storage, restarts the same job right away, swaps empty spools. | $300 | $6 | $250 |
 | Technician | Clears spaghetti and restarts prints, swaps empty spools. | $800 | $10 | $900 |
 | Buyer | Watches the filament stock: when the shelf runs low, orders spools at the computer and loads them into empty printers. | $500 | $7 | $600 |
-| Salesperson | Takes on and ships B2B orders. At the desk, speeds up the shop by 30%. | $1,500 | $15 | $2,500 |
+| Salesperson | Takes on and ships B2B orders, except the order of the day. At the desk, speeds up the shop by 30%. | $1,500 | $15 | $2,500 |
 | Finisher | Works in the workshop: sands, paints and assembles free stock — always the pieces that earn the most. | $1,200 | $9 | $1,500 |
 | Production manager | Sets the printers' plans himself: the best-paying products there is filament for, spread over a few kinds. A new product unlocked? He moves printers to it. | $3,000 | $20 | $5,000 |
 

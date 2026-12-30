@@ -614,3 +614,10 @@ mark.todo { background: rgba(255, 93, 115, .16); color: #ff9aa8; padding: 0 4px;
 .stores .s-web:hover { background: transparent; color: var(--text); }
 .stores .s-web .ico { width: 20px; height: 20px; }
 .stores .s-web .sb-txt b { font-size: 16px; }
+
+/* pricing */
+.plans { margin: 28px 0; }
+.plans .panel h2 { margin-top: 0; }
+.plan-price { font-size: 32px; color: var(--gold); margin: 0 0 16px; line-height: 1.2; }
+.plan-price small { display: block; font-size: 16px; color: inherit; opacity: .8; }
+.doc .stores { margin: 24px 0; justify-content: flex-start; }
