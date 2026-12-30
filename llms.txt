@@ -4,7 +4,8 @@
 
 - Genre: tycoon / business simulation / idle, pixel art, single player
 - Platforms: Android (Google Play), iPhone and iPad (App Store), web browser, Windows and Linux (itch.io). A Steam version is coming.
-- Price: free public beta. No ads in the browser and PC versions; in the Android and iOS apps only optional rewarded ads.
+- Version: 0.10.0a. Free public beta, on Google Play since 16 December 2026.
+- Price: free, with one optional one-time purchase (Premium). No ads in the browser and PC versions; in the Android and iOS apps only optional rewarded ads.
 - Languages: English, Polish, German
 - Developer: Tiny Ledger (https://tinyledgergames.com/)
 - Contact: support@spaghettiinc.cloud
@@ -34,31 +35,35 @@
 - Grows: buys printers, builds floors, hires a crew (operators, technician, buyer, sales rep, finisher, production manager).
 - Sells through a marketplace, company (B2B) orders with deadlines, market fairs with event cards, and later an own web shop and brand.
 - Reacts to stories: a product going viral and the knock-offs that follow, a filament crisis, power cuts, customer reviews.
-- Comes back daily: an order of the day sized to the farm, a streak bonus, a trend of the week and a weekly global ranking.
+- Follows a story in the first week: "Igor's printer", seven animated episodes, one for each day played, with decisions and three endings.
+- Prints things for the garage itself, such as a spool wall, a cat tree or a boat; a project takes about three days.
+- Comes back daily: an order of the day sized to the farm whose reward can be doubled once, a streak bonus, optional reminders on Android and iPhone, a trend of the week and a weekly global ranking.
 - The farm keeps working while the game is closed (up to 24 hours, at half pace for the first 2 and slower after that).
 - Late game: an industrial hall next to the garage, with automatic cabinets of 9 printers and a robot arm each, its own crew and industrial clients.
+- After the first company: ring the bell, sell and open a confectionery, a jeweller, a motorsport workshop, a robot maker or a second garage. Each has its own hall 2; the first four have three fairs each of their own.
 
 ## Progress of an active player (real saves of the developers' test bot)
 
-- 20 min of play: 4 printers, 1 floor, crew of 2, $1,672 earned. A few printers, the first marketplace sales and two helpers. The second floor is the next goal.
-- 1 hour of play: 8 printers, 2 floors, crew of 4, $11,397 earned. Companies order batches of parts with a deadline. The crew starts to carry the work.
-- 2 hours of play: 16 printers, 4 floors, crew of 8, $113,293 earned. Your own web shop and brand, and a finishing workshop that turns prints into premium products.
-- 5 hours of play: 24 printers, 6 floors, crew of 8, $1,376,455 earned. Six floors of printers, a full crew and over a million dollars earned.
+- 20 min of play: 4 printers, 1 floor, crew of 2, $2,123 earned. A few printers, the first marketplace sales and two helpers. The plan of the second floor hangs on the wall.
+- 1 hour of play: 8 printers, 2 floors, crew of 6, $62,245 earned. Companies order batches of parts with a deadline, the web shop sells the rest, and the crew carries most of the work.
+- 2 hours of play: 12 printers, 3 floors, crew of 7, $243,285 earned. A finishing workshop turns prints into premium products. The hall next door is almost within reach.
+- 5 hours of play: 20 printers, 5 floors, crew of 9, $2,273,095 earned. The first automatic cabinets work in hall 2, and the garage has room for one more floor.
 
 ## Beginner's guide
 
-Short answer: take small company orders first, go to the local market as soon as your shelf fills up, buy a second printer, then hire an operator and a buyer so the farm runs without you.
+Short answer: take small company orders first, buy a second printer, say yes when the first helper asks for a trial day, go to the local market when it invites you, then hire a buyer so the farm runs without you.
 
 Numbers from version 0.10.0a.
 
 ### What should I do in the first 20 minutes?
 
-1. Tap the printer and start your first print. A name keychain takes a few seconds and little filament.
-2. Accept the first order on the board above the desk. Company orders pay as soon as you send them, and more than the shop does.
-3. Let the other prints go to the shelf. They sell on their own.
-4. Buy a second printer once you have the money. More printers mean bigger orders finished on time.
-5. When the shelf fills up, pack the van for the local market. People there pay up to ×4 the shop price and the stall costs only $20.
-6. Hire an operator, then a buyer. The operator clears and restarts printers, the buyer keeps filament in stock.
+1. The farm is running when you arrive. Take the finished keychain off the printer and send the first order to the school. Companies pay as soon as you send, and more than the shop does.
+2. Soon one print turns into spaghetti. It is meant to happen and costs you nothing: clear the bed and print again.
+3. Buy a second printer. More printers mean bigger orders finished on time.
+4. What no order needs goes to the shelf and sells on its own.
+5. After 15 prints you take off yourself, somebody asks for a job. The first day is free, so say yes. After it you decide whether they stay.
+6. Around the eighth minute the local market invites you, with a short list of goods and a free stall. People there pay up to ×4 the shop price. Later the stall costs $20.
+7. Save up for the second floor, $1,200. The building plan on the wall fills with colour as you get closer.
 
 ### What is worth printing?
 
@@ -105,7 +110,9 @@ A power cut ruins every print that is running. A UPS keeps the printers going fo
 
 ### Who should I hire first?
 
-Start with the operator, then the buyer. Without a buyer the farm stops when the filament runs out, and wages are still paid. Wages are charged every minute.
+The first helper comes to you: an operator who works one real day for free. If they stay, you pay only the wage, without the hiring fee.
+
+The buyer comes next. Without one the farm stops when the filament runs out, and wages are still paid. Wages are charged every minute.
 
 | Role | What they do | Hiring | Wage per minute | Unlocks at |
 | --- | --- | --- | --- | --- |
@@ -129,7 +136,7 @@ The marketplace takes a commission. Later you can open your own shop, which has 
 
 ### Which fair should I choose?
 
-Fairs differ in what people want to buy, so pack for the crowd: figurines for the fantasy convention, gifts for the Christmas market, technical parts for the industry fair. Fairs open once you have earned $1,500, or earlier if your shelf gets full.
+Fairs differ in what people want to buy, so pack for the crowd: figurines for the fantasy convention, gifts for the Christmas market, technical parts for the industry fair. The first trip is an invitation to the local market. If you turn it down, fairs open when you have earned $3,000 or when your shelf is full.
 
 Fairs grow with your company: from $100K, $1M and $10M earned in total the van, the crowd and the prices get bigger, and the stall costs more. The table shows the first level.
 
@@ -141,11 +148,37 @@ Fairs grow with your company: from $100K, $1M and $10M earned in total the van, 
 | Industry expo | $400 | ×1.6 | 6 min | $5,000 |
 | Winter Retro Fair | $60 | ×1.8 | 4 min | $1,000 |
 
+These are the fairs of the first company and of the second garage. The other four trades have three each of their own, from a small one to a big one:
+
+- confectionery: School Bake Sale, Chocolate Festival, Wedding Fair
+- jeweller: Miniatures Tournament, Mineral Fair, Night at the Museum
+- motorsport: Night Tuning Meet, Race Day Paddock, Moto Oldtimer Jumble
+- robots: Sunday Electronics Market, Robot Fights, Automation Expo
+
+### What is worth doing every day?
+
+After your first company order the order of the day begins. It is sized to your farm and pays up to ×2.5 the shop price. Every day in a row adds 10%, up to 60%.
+
+- accept and send it yourself: the sales rep leaves it to you
+- once it is sent, you can double the reward, once a day: on a phone for an ad, with Premium right away
+- in the first week look for the next episode of “Igor’s printer”, one for each day you play; a missed day costs nothing
+- on Android and iPhone the game can remind you, once a day at most: Options → Reminders
+
+### What are garage projects?
+
+From the second floor on, a sketch hangs in the garage. Pick a project and one or two printers, and they print parts for you: a spool wall, then a cat tree if you have a cat, then a boat and more.
+
+A project has three stages (30, 35, 40 parts). After each one the glue dries until the next morning, and then one decision waits. The first project costs $800 in all, every next one twice as much.
+
+What you finish stays in the garage and helps for good. The spool wall makes filament about 5% cheaper, and with a cat tree the crew rests about 10% faster. Nothing is lost if you come back later.
+
 ### What comes after the garage?
 
 After $250,000 earned in total, the plot next door is for sale: an industrial hall for $225,000. It holds automatic cabinets with 9 printers and a robot arm each, its own crew and industrial clients.
 
 There are no shelves and no carrying there. Each cabinet collects parts in its magazine and you send them out in batches.
+
+In the companies after the first, hall 2 is different every time: a chocolate factory, a foundry, a workshop for old cars, a robot factory, or racks with printers of your own design. If you leave its special decision alone, it earns as usual.
 
 ### What happens when I ring the bell?
 
@@ -168,7 +201,7 @@ Spaghetti Inc. — 3D Print Tycoon is a cozy pixel-art business game about runni
 
 ### Is it free?
 
-Yes. The public beta is free on Google Play, on the App Store and in the browser. In the apps, ads only play when you choose a reward such as Turbo. The browser and PC versions have no ads.
+Yes. The public beta is free on Google Play, on the App Store and in the browser. In the apps, ads only play when you choose a reward such as Turbo. The browser and PC versions have no ads. There is one optional purchase, Premium, and you pay for it once.
 
 ### Where can I play?
 
@@ -180,15 +213,15 @@ No. The game explains filament, calibration and failed prints (the famous spaghe
 
 ### Does the farm work while I am away?
 
-Yes. Your printers and crew keep working for up to 24 hours while the game is closed, at half pace for the first 2 hours and slower after that, and the game shows what you earned when you come back.
+Yes. Your printers and crew keep working for up to 24 hours while the game is closed, at half pace for the first 2 hours and slower after that, and the game shows what the farm earned when you come back.
 
 ### What is there to come back for every day?
 
-An order of the day sized to your farm, a streak bonus for delivering it day after day, a trend of the week that changes product prices, and a weekly global ranking.
+In the first week, the next episode of Igor’s printer. If you are building something for the garage, a decision often waits in the morning. Every day there is an order of the day sized to your farm, with a bonus for a streak. Once it is sent, you can double the reward: on a phone for an ad, with Premium right away. There is also a trend of the week and a weekly global ranking. The app on your phone can remind you, once a day at most, and only if you switch it on.
 
 ### What is there after the first company?
 
-A second half of the game. Once hall 2 has 9 cabinets and one big project is finished, you can take the company public, sell it and open the next one as a confectionery, a jeweller, a motorsport workshop, a robot maker or a garage once more. It takes many hours to get there. If you would rather have a look now, the main menu has a ready company that stands right before the bell.
+A second half of the game. Once hall 2 has 9 cabinets and one big project is finished, you can take the company public, sell it and open the next one as a confectionery, a jeweller, a motorsport workshop, a robot maker or a garage once more. Each one has a hall 2 of its own, and the first four have their own fairs too. It takes many hours to get there. If you would rather have a look now, the main menu has a ready company that stands right before the bell.
 
 ### Will my progress carry over?
 
@@ -212,7 +245,7 @@ Spaghetti Inc. — 3D Print Tycoon to spokojna gra ekonomiczna w pixel arcie o p
 
 ### Czy gra jest darmowa?
 
-Tak. Publiczna beta jest darmowa w Google Play, w App Store i w przeglądarce. W aplikacjach reklama włącza się tylko wtedy, gdy sam wybierzesz nagrodę, np. Turbo. Wersje w przeglądarce i na PC nie mają reklam.
+Tak. Publiczna beta jest darmowa w Google Play, w App Store i w przeglądarce. W aplikacjach reklama włącza się tylko wtedy, gdy wybierzesz nagrodę, np. Turbo. Wersje w przeglądarce i na PC nie mają reklam. Jest jeden opcjonalny zakup, Premium, i płacisz za niego raz.
 
 ### Gdzie mogę zagrać?
 
@@ -224,15 +257,15 @@ Nie. Gra sama tłumaczy filament, kalibrację i nieudane wydruki (słynne spaghe
 
 ### Czy farma pracuje, gdy mnie nie ma?
 
-Tak. Drukarki i ekipa pracują do 24 godzin po zamknięciu gry: przez pierwsze 2 godziny w połowie tempa, potem wolniej, a po powrocie gra pokazuje, ile zarobiłeś.
+Tak. Drukarki i ekipa pracują do 24 godzin po zamknięciu gry: przez pierwsze 2 godziny w połowie tempa, potem wolniej, a po powrocie gra pokazuje, ile zarobiła farma.
 
 ### Po co wracać codziennie?
 
-Codziennie czeka zlecenie dnia dopasowane do Twojej farmy, seria z premią za dowożenie go dzień po dniu, trend tygodnia zmieniający ceny produktów i tygodniowy ranking globalny.
+W pierwszym tygodniu na następny odcinek „Drukarki Igora”. Jeśli budujesz coś do garażu, rano często czeka decyzja. Codziennie jest też zlecenie dnia dopasowane do Twojej farmy, z premią za serię. Po wysłaniu możesz podwoić nagrodę: na telefonie za reklamę, a z Premium od razu. Do tego trend tygodnia i tygodniowy ranking globalny. Aplikacja na telefonie może Ci o tym przypomnieć, najwyżej raz dziennie i tylko, jeśli to włączysz.
 
 ### Co jest po pierwszej firmie?
 
-Druga połowa gry. Gdy hala 2 ma 9 szaf, a jeden wielki projekt jest skończony, możesz wejść na giełdę, sprzedać firmę i otworzyć następną: cukiernię, pracownię jubilerską, motorsport, roboty albo garaż od nowa. Dojście tam zajmuje wiele godzin. Jeśli wolisz zajrzeć od razu, w menu głównym czeka gotowa firma, która stoi tuż przed dzwonem.
+Druga połowa gry. Gdy hala 2 ma 9 szaf, a jeden wielki projekt jest skończony, możesz wejść na giełdę, sprzedać firmę i otworzyć następną: cukiernię, pracownię jubilerską, motorsport, roboty albo garaż od nowa. Każda ma własną halę 2, a pierwsze cztery także własne targi. Dojście tam zajmuje wiele godzin. Jeśli wolisz zajrzeć od razu, w menu głównym czeka gotowa firma, która stoi tuż przed dzwonem.
 
 ### Czy postęp przejdzie do kolejnych wersji?
 

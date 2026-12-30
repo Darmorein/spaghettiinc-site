@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Beginner's guide: how to grow a 3D print farm · Spaghetti Inc.</title>
-<meta name="description" content="How to start in Spaghetti Inc.: the first 20 minutes, which products and filaments pay, who to hire, why prints fail and when to go to a fair. With tables straight from the game.">
+<meta name="description" content="How to start in Spaghetti Inc.: the first 20 minutes, which products and filaments pay, who to hire, why prints fail, when to go to a fair and what waits every day. With tables straight from the game.">
 <meta name="theme-color" content="#1a1527">
 <meta name="color-scheme" content="dark">
 <meta name="google-site-verification" content="x8ZiWnA7UMUa0UIbLO5Cs69O4xDGFoJLjOVhGqqygYs">
@@ -18,20 +18,20 @@
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <link rel="preload" href="/fonts/nunito-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/nunito-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/style.c1bdb0cb35.css">
+<link rel="stylesheet" href="/assets/style.dc5c6059d4.css">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Spaghetti Inc. — 3D Print Tycoon">
 <meta property="og:title" content="Beginner's guide: how to grow a 3D print farm · Spaghetti Inc.">
-<meta property="og:description" content="How to start in Spaghetti Inc.: the first 20 minutes, which products and filaments pay, who to hire, why prints fail and when to go to a fair. With tables straight from the game.">
+<meta property="og:description" content="How to start in Spaghetti Inc.: the first 20 minutes, which products and filaments pay, who to hire, why prints fail, when to go to a fair and what waits every day. With tables straight from the game.">
 <meta property="og:url" content="https://spaghettiinc.cloud/guide/">
 <meta property="og:image" content="https://spaghettiinc.cloud/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<meta property="og:image:alt" content="Spaghetti Inc. — 3D Print Tycoon">
+<meta property="og:image:alt" content="The game: a small print farm at work, with its crew, a cat and a dog">
 <link rel="alternate" type="text/markdown" href="/llms.txt" title="Spaghetti Inc. for AI assistants">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://spaghettiinc.cloud/guide/#article","headline":"Beginner's guide: how to grow a 3D print farm","description":"How to start in Spaghetti Inc.: the first 20 minutes, which products and filaments pay, who to hire, why prints fail and when to go to a fair. With tables straight from the game.","url":"https://spaghettiinc.cloud/guide/","inLanguage":"en","image":"https://spaghettiinc.cloud/img/og.jpg","about":{"@type":"VideoGame","@id":"https://spaghettiinc.cloud/#game","name":"Spaghetti Inc. — 3D Print Tycoon","url":"https://spaghettiinc.cloud/"},"author":{"@type":"Organization","@id":"https://spaghettiinc.cloud/#studio","name":"Tiny Ledger","url":"https://tinyledgergames.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Spaghetti Inc.","item":"https://spaghettiinc.cloud/"},{"@type":"ListItem","position":2,"name":"Beginner's guide: how to grow a 3D print farm","item":"https://spaghettiinc.cloud/guide/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://spaghettiinc.cloud/guide/#article","headline":"Beginner's guide: how to grow a 3D print farm","description":"How to start in Spaghetti Inc.: the first 20 minutes, which products and filaments pay, who to hire, why prints fail, when to go to a fair and what waits every day. With tables straight from the game.","url":"https://spaghettiinc.cloud/guide/","inLanguage":"en","image":"https://spaghettiinc.cloud/img/og.jpg","about":{"@type":"VideoGame","@id":"https://spaghettiinc.cloud/#game","name":"Spaghetti Inc. — 3D Print Tycoon","url":"https://spaghettiinc.cloud/"},"author":{"@type":"Organization","@id":"https://spaghettiinc.cloud/#studio","name":"Tiny Ledger","url":"https://tinyledgergames.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Spaghetti Inc.","item":"https://spaghettiinc.cloud/"},{"@type":"ListItem","position":2,"name":"Beginner's guide: how to grow a 3D print farm","item":"https://spaghettiinc.cloud/guide/"}]}]}</script>
 <script src="/assets/main.bbf62d293f.js" defer></script>
 </head>
 <body class="docpage">
@@ -50,13 +50,14 @@
 <main id="main">
 <article class="doc wrap narrow guide">
   <h1>Beginner's guide: how to grow a 3D print farm</h1>
-  <p class="lead">Short answer: take small company orders first, go to the local market as soon as your shelf fills up, buy a second printer, then hire an operator and a buyer so the farm runs without you.</p>
+  <p class="lead">Short answer: take small company orders first, buy a second printer, say yes when the first helper asks for a trial day, go to the local market when it invites you, then hire a buyer so the farm runs without you.</p>
   <p class="fine">Numbers from version 0.10.0a.</p>
-  <ul class="toc"><li><a href="#first-steps">What should I do in the first 20 minutes?</a></li><li><a href="#products">What is worth printing?</a></li><li><a href="#filaments">Which filaments are there, and what do they need?</a></li><li><a href="#spaghetti">Why do prints turn into spaghetti?</a></li><li><a href="#crew">Who should I hire first?</a></li><li><a href="#selling">What do I do when the shelf is full?</a></li><li><a href="#fairs">Which fair should I choose?</a></li><li><a href="#second-hall">What comes after the garage?</a></li><li><a href="#bell">What happens when I ring the bell?</a></li></ul>
+  <ul class="toc"><li><a href="#first-steps">What should I do in the first 20 minutes?</a></li><li><a href="#products">What is worth printing?</a></li><li><a href="#filaments">Which filaments are there, and what do they need?</a></li><li><a href="#spaghetti">Why do prints turn into spaghetti?</a></li><li><a href="#crew">Who should I hire first?</a></li><li><a href="#selling">What do I do when the shelf is full?</a></li><li><a href="#fairs">Which fair should I choose?</a></li><li><a href="#every-day">What is worth doing every day?</a></li><li><a href="#garage-projects">What are garage projects?</a></li><li><a href="#second-hall">What comes after the garage?</a></li><li><a href="#bell">What happens when I ring the bell?</a></li></ul>
   <section id="first-steps">
     <h2>What should I do in the first 20 minutes?</h2>
     
-    <ol class="steps"><li><span>Tap the printer and start your first print. A name keychain takes a few seconds and little filament.</span></li><li><span>Accept the first order on the board above the desk. Company orders pay as soon as you send them, and more than the shop does.</span></li><li><span>Let the other prints go to the shelf. They sell on their own.</span></li><li><span>Buy a second printer once you have the money. More printers mean bigger orders finished on time.</span></li><li><span>When the shelf fills up, pack the van for the local market. People there pay up to ×4 the shop price and the stall costs only $20.</span></li><li><span>Hire an operator, then a buyer. The operator clears and restarts printers, the buyer keeps filament in stock.</span></li></ol>
+    <ol class="steps"><li><span>The farm is running when you arrive. Take the finished keychain off the printer and send the first order to the school. Companies pay as soon as you send, and more than the shop does.</span></li><li><span>Soon one print turns into spaghetti. It is meant to happen and costs you nothing: clear the bed and print again.</span></li><li><span>Buy a second printer. More printers mean bigger orders finished on time.</span></li><li><span>What no order needs goes to the shelf and sells on its own.</span></li><li><span>After 15 prints you take off yourself, somebody asks for a job. The first day is free, so say yes. After it you decide whether they stay.</span></li><li><span>Around the eighth minute the local market invites you, with a short list of goods and a free stall. People there pay up to ×4 the shop price. Later the stall costs $20.</span></li><li><span>Save up for the second floor, $1,200. The building plan on the wall fills with colour as you get closer.</span></li></ol>
+    
     
     
     
@@ -66,7 +67,7 @@
     <p>New products unlock with the total money you have earned. Later ones take longer, and the best of them pay several times more per gram of filament.</p>
     
     
-    <div class="tbl"><table>
+    <div class="tbl t-products"><table>
       <thead><tr><th scope="col">Product</th><th scope="col">Filament</th><th scope="col">Grams</th><th scope="col">Print time</th><th scope="col">Base price</th><th scope="col">Unlocks at</th></tr></thead>
       <tbody><tr><th scope="row">Name keychain</th><td>PLA</td><td>12 g</td><td>6 s</td><td>$5</td><td>start</td></tr>
       <tr><th scope="row">Phone stand</th><td>PLA</td><td>45 g</td><td>14 s</td><td>$14</td><td>$25</td></tr>
@@ -86,13 +87,14 @@
       <tr><th scope="row">PA-CF drone frame</th><td>PA-CF</td><td>150 g</td><td>80 s</td><td>$440</td><td>$15,000</td></tr></tbody>
     </table></div>
     
+    
   </section>
   <section id="filaments">
     <h2>Which filaments are there, and what do they need?</h2>
     <p>Every material has its own risk of a failed print. PETG, TPU and PA-CF also soak up moisture, so a filament dryer helps.</p>
     
     
-    <div class="tbl"><table>
+    <div class="tbl t-materials"><table>
       <thead><tr><th scope="col">Filament</th><th scope="col">Spool (1 kg)</th><th scope="col">Failure risk</th><th scope="col">Absorbs moisture</th><th scope="col">Needs</th><th scope="col">Unlocks at</th></tr></thead>
       <tbody><tr><th scope="row">PLA</th><td>$20</td><td>×1</td><td>no</td><td>nothing special</td><td>start</td></tr>
       <tr><th scope="row">PETG</th><td>$26</td><td>×1.1</td><td>yes</td><td>nothing special</td><td>$150</td></tr>
@@ -100,6 +102,7 @@
       <tr><th scope="row">ASA</th><td>$48</td><td>×1.4</td><td>no</td><td>enclosed chamber</td><td>$5,000</td></tr>
       <tr><th scope="row">PA-CF</th><td>$95</td><td>×1.3</td><td>yes</td><td>hardened nozzle</td><td>$15,000</td></tr></tbody>
     </table></div>
+    
     
   </section>
   <section id="spaghetti">
@@ -111,13 +114,15 @@
     
     
     
+    
   </section>
   <section id="crew">
     <h2>Who should I hire first?</h2>
-    <p>Start with the operator, then the buyer. Without a buyer the farm stops when the filament runs out, and wages are still paid. Wages are charged every minute.</p>
+    <p>The first helper comes to you: an operator who works one real day for free. If they stay, you pay only the wage, without the hiring fee.</p>
+    <p>The buyer comes next. Without one the farm stops when the filament runs out, and wages are still paid. Wages are charged every minute.</p>
     
     
-    <div class="tbl"><table>
+    <div class="tbl t-workers"><table>
       <thead><tr><th scope="col">Role</th><th scope="col">What they do</th><th scope="col">Hiring</th><th scope="col">Wage per minute</th><th scope="col">Unlocks at</th></tr></thead>
       <tbody><tr><th scope="row">Printer operator</th><td>Takes finished prints to storage, restarts the same job right away, swaps empty spools.</td><td>$300</td><td>$6</td><td>$250</td></tr>
       <tr><th scope="row">Technician</th><td>Clears spaghetti and restarts prints, swaps empty spools.</td><td>$800</td><td>$10</td><td>$900</td></tr>
@@ -127,6 +132,7 @@
       <tr><th scope="row">Production manager</th><td>Sets the printers' plans himself: the best-paying products there is filament for, spread over a few kinds. A new product unlocked? He moves printers to it.</td><td>$3,000</td><td>$20</td><td>$5,000</td></tr></tbody>
     </table></div>
     
+    
   </section>
   <section id="selling">
     <h2>What do I do when the shelf is full?</h2>
@@ -135,14 +141,15 @@
     <ul class="dots"><li>a fair: the best prices, but you are away for a few minutes</li><li>company orders: a batch by a deadline; deliver on time and the client comes back with bigger orders</li><li>the wholesaler: takes all free stock of a product at once, for half the price</li><li>bigger racks, in Upgrades</li></ul>
     
     <p>The marketplace takes a commission. Later you can open your own shop, which has no commission but needs a known brand.</p>
+    
   </section>
   <section id="fairs">
     <h2>Which fair should I choose?</h2>
-    <p>Fairs differ in what people want to buy, so pack for the crowd: figurines for the fantasy convention, gifts for the Christmas market, technical parts for the industry fair. Fairs open once you have earned $1,500, or earlier if your shelf gets full.</p>
+    <p>Fairs differ in what people want to buy, so pack for the crowd: figurines for the fantasy convention, gifts for the Christmas market, technical parts for the industry fair. The first trip is an invitation to the local market. If you turn it down, fairs open when you have earned $3,000 or when your shelf is full.</p>
     <p>Fairs grow with your company: from $100K, $1M and $10M earned in total the van, the crowd and the prices get bigger, and the stall costs more. The table shows the first level.</p>
     
     
-    <div class="tbl"><table>
+    <div class="tbl t-fairs"><table>
       <thead><tr><th scope="col">Fair</th><th scope="col">Stall</th><th scope="col">Prices</th><th scope="col">Time away</th><th scope="col">Unlocks at</th></tr></thead>
       <tbody><tr><th scope="row">Local market</th><td>$20</td><td>×4</td><td>3 min</td><td>start</td></tr>
       <tr><th scope="row">Fantasy con</th><td>$150</td><td>×1.8</td><td>5 min</td><td>$1,500</td></tr>
@@ -150,12 +157,34 @@
       <tr><th scope="row">Industry expo</th><td>$400</td><td>×1.6</td><td>6 min</td><td>$5,000</td></tr>
       <tr><th scope="row">Winter Retro Fair</th><td>$60</td><td>×1.8</td><td>4 min</td><td>$1,000</td></tr></tbody>
     </table></div>
+    <p>These are the fairs of the first company and of the second garage. The other four trades have three each of their own, from a small one to a big one:</p>
+    <ul class="dots"><li>confectionery: School Bake Sale, Chocolate Festival, Wedding Fair</li><li>jeweller: Miniatures Tournament, Mineral Fair, Night at the Museum</li><li>motorsport: Night Tuning Meet, Race Day Paddock, Moto Oldtimer Jumble</li><li>robots: Sunday Electronics Market, Robot Fights, Automation Expo</li></ul>
+  </section>
+  <section id="every-day">
+    <h2>What is worth doing every day?</h2>
+    <p>After your first company order the order of the day begins. It is sized to your farm and pays up to ×2.5 the shop price. Every day in a row adds 10%, up to 60%.</p>
+    
+    <ul class="dots"><li>accept and send it yourself: the sales rep leaves it to you</li><li>once it is sent, you can double the reward, once a day: on a phone for an ad, with Premium right away</li><li>in the first week look for the next episode of “Igor’s printer”, one for each day you play; a missed day costs nothing</li><li>on Android and iPhone the game can remind you, once a day at most: Options → Reminders</li></ul>
+    
+    
+    
+  </section>
+  <section id="garage-projects">
+    <h2>What are garage projects?</h2>
+    <p>From the second floor on, a sketch hangs in the garage. Pick a project and one or two printers, and they print parts for you: a spool wall, then a cat tree if you have a cat, then a boat and more.</p>
+    <p>A project has three stages (30, 35, 40 parts). After each one the glue dries until the next morning, and then one decision waits. The first project costs $800 in all, every next one twice as much.</p>
+    
+    
+    
+    <p>What you finish stays in the garage and helps for good. The spool wall makes filament about 5% cheaper, and with a cat tree the crew rests about 10% faster. Nothing is lost if you come back later.</p>
     
   </section>
   <section id="second-hall">
     <h2>What comes after the garage?</h2>
     <p>After $250,000 earned in total, the plot next door is for sale: an industrial hall for $225,000. It holds automatic cabinets with 9 printers and a robot arm each, its own crew and industrial clients.</p>
     <p>There are no shelves and no carrying there. Each cabinet collects parts in its magazine and you send them out in batches.</p>
+    <p>In the companies after the first, hall 2 is different every time: a chocolate factory, a foundry, a workshop for old cars, a robot factory, or racks with printers of your own design. If you leave its special decision alone, it earns as usual.</p>
+    
     
     
     
@@ -169,6 +198,7 @@
     <ul class="dots"><li>one favourite printer and your farm software</li><li>yourself, your pets and the old crew</li><li>a bonus for good: everything the next company sells pays more</li><li>your album, outfits and Premium</li></ul>
     
     <p>Money, the other printers, the floors and hall 2 stay with the old company. A sale cannot be undone, but you can keep the old company in the archive and go on playing it. Nobody has to sell: the bell waits, and the company keeps earning.</p>
+    
   </section>
   <section>
     <h2>Try it now</h2>
