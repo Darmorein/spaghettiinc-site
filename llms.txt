@@ -4,7 +4,7 @@
 
 - Genre: tycoon / business simulation / idle, pixel art, single player
 - Platforms: Android (Google Play), iPhone and iPad (App Store), web browser, Windows and Linux (itch.io). A Steam version is coming.
-- Version: 0.10.1. Free public beta, on Google Play since 16 December 2026.
+- Version: 0.10.1a. Free public beta, on Google Play since 16 December 2026.
 - Price: free, with one optional one-time purchase (Premium). No ads in the browser and PC versions; in the Android and iOS apps only optional rewarded ads.
 - Languages: English, Polish, German
 - Developer: Tiny Ledger (https://tinyledgergames.com/)
@@ -53,7 +53,7 @@
 
 Short answer: take small company orders first, buy a second printer, say yes when the first helper asks for a trial day, go to the local market when it invites you, then hire a buyer so the farm runs without you.
 
-Numbers from version 0.10.1.
+Numbers from version 0.10.1a.
 
 ### What should I do in the first 20 minutes?
 
@@ -225,7 +225,7 @@ A second half of the game. Once hall 2 has 9 cabinets and one big project is fin
 
 ### Will my progress carry over?
 
-Yes. Saves carry over between beta versions. At version 1.0 everyone starts a new company, and your current one moves to the archive: you can open it and play on whenever you like. Premium, season rewards and your looks stay.
+Yes. Your company stays, between versions and also after version 1.0. Nobody starts over. Premium, season rewards and your looks stay too.
 
 ### What music is in the game?
 
@@ -269,7 +269,7 @@ Druga połowa gry. Gdy hala 2 ma 9 szaf, a jeden wielki projekt jest skończony,
 
 ### Czy postęp przejdzie do kolejnych wersji?
 
-Tak. Zapisy przechodzą między wersjami bety. W wersji 1.0 każdy zakłada nową firmę, a obecna trafia do archiwum: możesz ją otworzyć i grać w niej dalej, kiedy chcesz. Premium, nagrody z sezonów i wygląd zostają.
+Tak. Twoja firma zostaje, między wersjami i także po wersji 1.0. Nikt nie zaczyna od nowa. Premium, nagrody z sezonów i wygląd też zostają.
 
 ### Jaka muzyka gra w tle?
 

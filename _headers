@@ -11,6 +11,6 @@
   Content-Type: text/plain; charset=utf-8
 /play/*
   ! Content-Security-Policy
-  Content-Security-Policy: default-src 'self'; connect-src 'self' https://*.supabase.co; img-src 'self' data: blob:; media-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; font-src 'self' data:; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'
+  Content-Security-Policy: default-src 'self'; connect-src 'self' https://*.supabase.co https://api.paddle.com; img-src 'self' data: blob: https://cdn.paddle.com; media-src 'self' data: blob:; style-src 'self' 'unsafe-inline' https://cdn.paddle.com; script-src 'self' https://cdn.paddle.com; frame-src https://buy.paddle.com; font-src 'self' data:; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'
 /play/sw.js
   Cache-Control: no-cache
