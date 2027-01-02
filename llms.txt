@@ -4,7 +4,7 @@
 
 - Genre: tycoon / business simulation / idle, pixel art, single player
 - Platforms: Android (Google Play), iPhone and iPad (App Store), web browser, Windows and Linux (itch.io). A Steam version is coming.
-- Version: 1.0.0. Free, on Google Play since 16 December 2026.
+- Version: 1.0.1. Free, on Google Play since 16 December 2026.
 - Price: free, with one optional one-time purchase (Premium). No ads in the browser and PC versions; in the Android and iOS apps only optional rewarded ads.
 - Languages: English, Polish, German
 - Developer: Tiny Ledger (https://tinyledgergames.com/)
@@ -53,7 +53,7 @@
 
 Short answer: take small company orders first, buy a second printer, say yes when the first helper asks for a trial day, go to the local market when it invites you, then hire a buyer so the farm runs without you.
 
-Numbers from version 1.0.0.
+Numbers from version 1.0.1.
 
 ### What should I do in the first 20 minutes?
 
